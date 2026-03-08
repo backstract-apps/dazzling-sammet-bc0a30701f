@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dazzling-sammet-bc0a30701f-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: dazzling-sammet-bc0a30701f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
